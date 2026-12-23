@@ -14,15 +14,15 @@
     "test": "mocha",
     "typecheck": "tsc --noEmit"
   },
-  "packageManager": "yarn@1.22.22",
+  "packageManager": "yarn@4.19.0",
   "devDependencies": {
-    "@biomejs/biome": "^2.6.12",
+    "@biomejs/biome": "^2.6.11",
     "@types/chai": "^5.2.3",
     "@types/mocha": "^10.0.10",
     "@types/node": "^24.19.5",
     "chai": "^6.3.0",
     "mocha": "^12.0.3",
     "node-fetch": "^3.3.2",
-    "typescript": "^7.1.2"
+    "typescript": "^7.0.2"
   }
 }
