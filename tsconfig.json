@@ -2,10 +2,12 @@
   "compilerOptions": {
     "outDir": "./lib",
     "rootDir": "./test",
-    "allowSyntheticDefaultImports": true,
     "lib": ["ES2022"],
-    "module": "ES2020",
-    "moduleResolution": "node",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true,
+    "types": ["node", "mocha"],
     "target": "ES2022"
   },  
   "include": ["test/**/*"],
