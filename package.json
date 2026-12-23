@@ -10,10 +10,13 @@
     "node": ">=24.0.0"
   },
   "scripts": {
+    "lint": "biome lint --error-on-warnings .",
     "test": "mocha",
     "typecheck": "tsc --noEmit"
   },
+  "packageManager": "yarn@1.22.22",
   "devDependencies": {
+    "@biomejs/biome": "^2.6.12",
     "@types/chai": "^5.2.3",
     "@types/mocha": "^10.0.10",
     "@types/node": "^24.19.5",
